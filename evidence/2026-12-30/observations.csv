@@ -1,12 +1,12 @@
-case_id,condition_zh,condition_en,checks,mass_g,estimated_hover_min,height_gain_1s_m,power_warning,finished,next_gate_if_open,time_delta_vs_G1_s
-F1,原配,stock,5,649,10.0,4.41,no,,,
-F2,换电池,replacement,5,731,18.0,3.77,yes,,,
-F3,换回原配,stock restored,5,649,10.0,4.41,no,,,
-G1,正向闭环,forward lap,3,,,,,yes,,0.00
-G2,首门前等两秒,wait 2 s before start,3,,,,,yes,,0.00
-G3,首门后等两秒,wait 2 s after start,3,,,,,yes,,2.00
-G4,三门后停止,stop after gate 3,3,,,,,no,1,
-G5,绕过二号门穿三号门,bypass gate 2 and cross gate 3,3,,,,,no,2,
-G6,反穿二号门,reverse gate 2,3,,,,,no,2,
-G7,补正再闭环,correct and complete,3,,,,,yes,,
-G8,反穿终点,reverse finish,3,,,,,no,1,
+case_id,condition_zh,condition_en,checks,mass_g,estimated_hover_min,height_gain_1s_m,power_warning,finished,next_gate_if_open,time_delta_vs_G1_s,产品 Product,版本 Version,日期 Date,范围 Scope
+F1,原配,stock,5,649,10.0,4.41,no,,,,煦飞智能 AIfly / XuFei AIfly,0.29.0 开发版 / development build,2026-12-30,离线装配仿真，非实飞续航 / Offline build simulation; not real endurance
+F2,换电池,replacement,5,731,18.0,3.77,yes,,,,煦飞智能 AIfly / XuFei AIfly,0.29.0 开发版 / development build,2026-12-30,离线装配仿真，非实飞续航 / Offline build simulation; not real endurance
+F3,换回原配,stock restored,5,649,10.0,4.41,no,,,,煦飞智能 AIfly / XuFei AIfly,0.29.0 开发版 / development build,2026-12-30,离线装配仿真，非实飞续航 / Offline build simulation; not real endurance
+G1,正向闭环,forward lap,3,,,,,yes,,0.00,煦飞智能 AIfly / XuFei AIfly,0.29.0 开发版 / development build,2026-12-30,离线预设轨迹，非真人联机 / Offline scripted paths; not live racing
+G2,首门前等两秒,wait 2 s before start,3,,,,,yes,,0.00,煦飞智能 AIfly / XuFei AIfly,0.29.0 开发版 / development build,2026-12-30,离线预设轨迹，非真人联机 / Offline scripted paths; not live racing
+G3,首门后等两秒,wait 2 s after start,3,,,,,yes,,2.00,煦飞智能 AIfly / XuFei AIfly,0.29.0 开发版 / development build,2026-12-30,离线预设轨迹，非真人联机 / Offline scripted paths; not live racing
+G4,三门后停止,stop after gate 3,3,,,,,no,1,,煦飞智能 AIfly / XuFei AIfly,0.29.0 开发版 / development build,2026-12-30,离线预设轨迹，非真人联机 / Offline scripted paths; not live racing
+G5,绕过二号门穿三号门,bypass gate 2 and cross gate 3,3,,,,,no,2,,煦飞智能 AIfly / XuFei AIfly,0.29.0 开发版 / development build,2026-12-30,离线预设轨迹，非真人联机 / Offline scripted paths; not live racing
+G6,反穿二号门,reverse gate 2,3,,,,,no,2,,煦飞智能 AIfly / XuFei AIfly,0.29.0 开发版 / development build,2026-12-30,离线预设轨迹，非真人联机 / Offline scripted paths; not live racing
+G7,补正再闭环,correct and complete,3,,,,,yes,,,煦飞智能 AIfly / XuFei AIfly,0.29.0 开发版 / development build,2026-12-30,离线预设轨迹，非真人联机 / Offline scripted paths; not live racing
+G8,反穿终点,reverse finish,3,,,,,no,1,,煦飞智能 AIfly / XuFei AIfly,0.29.0 开发版 / development build,2026-12-30,离线预设轨迹，非真人联机 / Offline scripted paths; not live racing

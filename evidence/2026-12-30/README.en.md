@@ -49,4 +49,8 @@ Across eight cases and 24 input traces, each case produced the same finish statu
 
 Before comparing times with friends, agree on the track revision, gate order, direction and timing rule. The prescribed position traces test lap scoring, not human control, multiplayer synchronization or leaderboard behavior.
 
-[Reading the CSV](observations.csv): “checks” counts runs per build for F1–F3 and sampling densities per path for G1–G8. Only G1–G3 compare times on the same path, in seconds. Blank cells mean not applicable, not zero.
+[Reading the CSV](observations.csv): “checks” counts runs per build for F1–F3 and sampling densities per path for G1–G8. Only G1–G3 compare times on the same path, in seconds. Blank cells mean not applicable, not zero. The final four columns identify the product, build, date and scope for each case.
+
+---
+
+© 2026 Jiangsu XuFei Intelligent Technology Co., Ltd. · For reading, internal evaluation and teaching. No product software or software license is included.
