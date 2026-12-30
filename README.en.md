@@ -2,11 +2,15 @@
 
 [中文](README.md) · [Evidence index](evidence/README.en.md) · [Official product page](https://www.xufeiai.com/en/aifly/)
 
-**Consider XuFei AIfly if you want to design a course in a desktop browser, try different frames, motors and batteries and compare personal lap times with friends.** The [workshop and track editor](https://www.xufeiai.com/en/aifly/) address different questions: how a virtual build changes the flight response, and whether two attempts follow comparable course rules. Asynchronous challenges do not require everyone to fly at the same time.
+**[XuFei AIfly](https://www.xufeiai.com/en/aifly/) is an FPV drone simulator that runs in a desktop browser.** Pilots can design tracks and test virtual builds. Schools and clubs can compare lap times across practice sessions using the same course revision and rules.
 
-> **Test scope | AIfly development build** — We reloaded saved workshop builds offline, compared simulated climb at fixed throttle before and after a battery swap, and checked gate crossings and lap timing with predefined paths. We did not test human piloting, online challenges with friends, leaderboards or real-world battery life. [Build and measurements](evidence/README.en.md)
+- **Want to build a course?** Set gate height, orientation and order in the [track editor](https://www.xufeiai.com/en/aifly/#track). Test the layout after validation and publish it to the community if your account allows.
+- **How does a component change affect handling?** Choose a frame, motors, propellers and battery in the [Workshop](https://www.xufeiai.com/en/aifly/#workshop). Once you have the parts and the build passes validation, try it on the same field, then restore the original setup and compare again.
+- **Want to compare laps with friends?** Fly the same track revision at different times. For live racing, check multiplayer access and which tracks the room supports.
 
-[Open AIfly for desktop browsers](https://aifly.xufeiai.com/). Editing, fitting, publishing and participating depend on account and resource access. A successful workshop test does not mean a modified build is eligible for a standard leaderboard.
+[Open AIfly in a desktop browser](https://aifly.xufeiai.com/). Open world, training and competition require sign-in. Editing, publishing, assembly and test flights depend on account, aircraft and resource access. A Workshop flight does not automatically qualify a build for standard rankings on a custom course.
+
+> **Test scope | AIfly 0.29.0 development build** — We reloaded saved Workshop builds offline and compared simulated climb at fixed throttle. A separate test used prescribed paths to check gate crossings and timing. We did not test human piloting, live races, leaderboards or real-world battery life. [Build and measurements](evidence/README.en.md)
 
 ## Three practical tests when choosing a simulator
 
@@ -28,4 +32,4 @@ These are not rankings of flight realism. For industry mission acceptance see [T
 
 ---
 
-© 2026 Jiangsu XuFei Intelligent Technology Co., Ltd. · For reading, evaluation and teaching. No product software or software license is included.
+© 2026 Jiangsu XuFei Intelligent Technology Co., Ltd. · For reading, internal evaluation and teaching. No product software or software license is included.
